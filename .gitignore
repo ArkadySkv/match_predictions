@@ -1,0 +1,15 @@
+data/
+*.parquet
+*.csv
+
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+notebooks/.ipynb_checkpoints/
+
+venv/
+.env/
+.venv/
+
+__pycache__/
+*.py[cod]
+.DS_Store
